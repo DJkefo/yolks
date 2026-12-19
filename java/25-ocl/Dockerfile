@@ -20,7 +20,6 @@
 # SOFTWARE.
 #
 
-
 FROM        --platform=$TARGETOS/$TARGETARCH eclipse-temurin:25-jdk
 
 LABEL       author="William V." maintainer="william.venner@infraly.co"
