@@ -33,6 +33,7 @@ jobs:
           - 23
           - 24
           - 25
+          - 25-ocl
           - 27
     steps:
       - uses: actions/checkout@v4
